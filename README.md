@@ -130,6 +130,7 @@ This applies to `npm start` and to Docker.
 | `litany-against-self-criticism.txt` | piyook |
 | `litany-against-social-anxiety.txt` | piyook |
 | `litany-against-worry.txt` | piyook |
+| `litany-for-a-bulletproof-mind.txt` | piyook |
 | `litany-for-calm.txt` | piyook |
 | `litany-for-determination.txt` | piyook |
 | `litany-for-hope.txt` | piyook |
