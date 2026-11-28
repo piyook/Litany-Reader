@@ -32,7 +32,7 @@ Add your own as `.txt` files in the `litanies` folder (see [File format](#file-f
 ## Install as an app
 
 <p align="center">
-  <img src="docs/phone-short-line.png" width="260" alt="Installed on an iPhone, the short form one line at a time: 'Winds rage around me, but within me is calm.' fills in blue on the out-breath, with five dots under the title for the five lines, and a soft blue heartbeat behind the breath ring">
+  <img src="docs/phone-short-line.png" width="260" alt="Installed on an iPhone, the short form one line at a time: 'Winds rage around me, but within me is calm.' fills in blue on the out-breath, with six dots under the title for the six lines, and a soft blue heartbeat behind the breath ring">
   &nbsp;&nbsp;
   <img src="docs/phone-short-whole.png" width="260" alt="Installed on an iPhone, the whole short form on one screen: the first two lines keep their breath colour and the third fills in amber on the in-breath, with a soft amber heartbeat behind the breath ring">
 </p>
@@ -134,6 +134,7 @@ This applies to `npm start` and to Docker.
 | `litany-for-determination.txt` | piyook |
 | `litany-for-hope.txt` | piyook |
 | `litany-for-patience.txt` | piyook |
+| `litany-for-perseverance.txt` | piyook |
 | `litany-for-resilience.txt` | piyook |
 | `litany-for-sleep.txt` | piyook |
 | `litany-of-gratitude.txt` | piyook |

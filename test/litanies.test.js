@@ -130,3 +130,23 @@ describe('listFiles and listLitanies', () => {
     expect(files.every((f) => f.endsWith('.txt'))).toBe(true);
   });
 });
+
+// Lines alternate in-breath (1st, 3rd, ...) and out-breath (2nd, 4th, ...).
+const forms = [];
+for (const file of await listFiles()) {
+  const { lines, short } = await parseLitany(file);
+  forms.push([file, 'full', lines]);
+  if (short.length) forms.push([file, 'short', short]);
+}
+
+describe('the bundled litanies keep in step with the breath', () => {
+  it.each(forms)('%s (%s form)', (file, form, lines) => {
+    lines.forEach((line, i) => {
+      const where = `${file} ${form} line ${i + 1}: ${line}`;
+      if (/^I breathe in\b/i.test(line)) expect(i % 2, where).toBe(0);
+      if (/^I breathe out\b/i.test(line)) expect(i % 2, where).toBe(1);
+    });
+    // An even number of lines ends on an out-breath, which closes the reading as a release.
+    expect(lines.length % 2, `${file} ${form} has ${lines.length} lines`).toBe(0);
+  });
+});
