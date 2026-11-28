@@ -134,6 +134,7 @@ This applies to `npm start` and to Docker.
 | `litany-for-determination.txt` | piyook |
 | `litany-for-hope.txt` | piyook |
 | `litany-for-patience.txt` | piyook |
+| `litany-for-perseverance.txt` | piyook |
 | `litany-for-resilience.txt` | piyook |
 | `litany-for-sleep.txt` | piyook |
 | `litany-of-gratitude.txt` | piyook |
