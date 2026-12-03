@@ -121,8 +121,9 @@
 /* A small filled heart just above the end of the litany's title while it is a
    favourite, like a superscript. It takes no space, so the title stays centred.
    Just to show it: favourites are changed with the toolbar heart or H. */
-.title-text {
+.title-end {
   position: relative;
+  display: inline-block;
 }
 .title-fav {
   position: absolute;
@@ -773,7 +774,8 @@ button {
   cursor: pointer;
 }
 /* The title and its favourite heart keep their own colours, not the line's dim one. */
-#line .title-text {
+#line .title-text,
+#line .title-end {
   color: inherit;
 }
 #line .title-fav {

@@ -32,7 +32,7 @@ Add your own as `.txt` files in the `litanies` folder (see [File format](#file-f
 ## Install as an app
 
 <p align="center">
-  <img src="docs/phone-short-line.png" width="260" alt="Installed on an iPhone, the short form one line at a time: 'Winds rage around me, but within me is calm.' fills in blue on the out-breath, with six dots under the title for the six lines, and a soft blue heartbeat behind the breath ring">
+  <img src="docs/phone-short-line.png" width="260" alt="Installed on an iPhone, the short form one line at a time: 'Winds rage around me, but within me is calm.' fills in blue on the out-breath, with three dots under the title for the three lines, and a soft blue heartbeat behind the breath ring">
   &nbsp;&nbsp;
   <img src="docs/phone-short-whole.png" width="260" alt="Installed on an iPhone, the whole short form on one screen: the first two lines keep their breath colour and the third fills in amber on the in-breath, with a soft amber heartbeat behind the breath ring">
 </p>
@@ -163,7 +163,7 @@ Author: Name
 
 - The first line is the title.
 - Every other non-empty line is one step on screen.
-- The app gives each step the opposite breath to the one before, starting with an in-breath, so "I draw breath…" should be an odd-numbered step and "I release it…" an even one. Every time through starts on an in-breath, even when it repeats. If the last step falls on an in-breath (an odd number of steps), the app adds one more out-breath and hold with the last line still showing, so the litany always ends breathing out. A step is one line as it is read: with [Split to fit a breath](#settings) on, a line over the word limit counts as two or more (a line of 13 or more words with a comma or full stop in it will split at the default of 12).
+- The app paces the breathing and shows a cue for every breath, so a litany needs no breathing lines of its own, and it can have any number of lines. Each time through starts on an in-breath; if the last line falls on an in-breath, the app adds one more out-breath with that line still showing, so it always ends breathing out.
 - An optional `Short version` (or `Short form`) line starts a short form: the lines after it are a quick version of the litany, read when [Short form](#views) is on. A litany without one is always read in full.
 - An optional `Author:` line, last in the file or last before `Short version`, is a credit, not a step. A line ending in `.`, `!` or `?` is always read as a step. It shows under the text in the whole-litany view, and as a small tag on the index when the litanies are not all by the same author.
 - The title decides where the litany sits on the index: "Litany against …" under **Holding steady**, "Litany for …" or "Litany of …" under **Every day**, anything else under **More**. See [The index](#the-index).
