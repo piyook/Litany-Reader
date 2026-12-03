@@ -804,19 +804,26 @@ function updateFavBtn() {
 }
 // Sets a title element's text. While the litany is a favourite, a small heart
 // sits just above the end of it, like a superscript, taking no space so the
-// title stays centred.
+// title stays centred. It hangs off the last word, so it follows it when the title wraps.
 function setTitle(el) {
   el.textContent = '';
   const text = document.createElement('span');
   text.className = 'title-text';
-  text.textContent = displayTitle();
+  const title = displayTitle();
+  text.textContent = title;
   el.append(text);
   if (currentId == null || !favs.includes(currentId)) return;
+  const cut = title.lastIndexOf(' ') + 1;
+  const end = document.createElement('span');
+  end.className = 'title-end';
+  end.textContent = title.slice(cut);
+  text.textContent = title.slice(0, cut);
+  text.append(end);
   const h = document.createElement('span');
   h.className = 'title-fav';
   h.title = 'Favourite';
   h.innerHTML = HEART;
-  text.append(h);
+  end.append(h);
 }
 // The title at the top (one-line view) and the one in the whole-litany view.
 function paintTitles() {
